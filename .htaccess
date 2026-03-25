@@ -1,0 +1,15 @@
+DirectoryIndex index.php
+
+RewriteEngine On
+
+# Redirect /home to the canonical root URL.
+RewriteRule ^home/?$ / [R=301,L]
+
+# Redirect explicit /index.php requests to the canonical root URL.
+RewriteCond %{THE_REQUEST} \s/+index\.php(?:\?|\s) [NC]
+RewriteRule ^index\.php$ / [R=301,L]
+
+# Route non-file, non-directory requests through the front controller.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L,QSA]

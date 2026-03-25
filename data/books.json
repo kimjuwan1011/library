@@ -1,0 +1,6 @@
+[
+  {"title":"PHP 실전 웹 프로그래밍","author":"김개발","publisher":"리코더스","category":"IT","publish_year":2024,"quantity":5,"available_quantity":5,"description":"PHP와 MySQL을 활용한 웹 개발 입문서"},
+  {"title":"MySQL 데이터베이스 기초","author":"박데이터","publisher":"데이터북스","category":"DB","publish_year":2023,"quantity":4,"available_quantity":4,"description":"정규화와 JOIN 실습 중심 데이터베이스 도서"},
+  {"title":"도서관 운영의 이해","author":"이도서","publisher":"북센터","category":"교양","publish_year":2022,"quantity":3,"available_quantity":3,"description":"공공 도서관 서비스와 운영 사례 정리"},
+  {"title":"프론트엔드 UI 패턴","author":"최퍼블","publisher":"웹디자인","category":"디자인","publish_year":2025,"quantity":6,"available_quantity":6,"description":"HTML/CSS 기반 UI 레이아웃 패턴 모음"}
+]

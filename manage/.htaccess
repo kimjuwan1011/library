@@ -1,0 +1,12 @@
+DirectoryIndex index.php
+
+RewriteEngine On
+
+# Redirect explicit /manage/index.php requests to the canonical /manage/ URL.
+RewriteCond %{THE_REQUEST} \s/+manage/index\.php(?:\?|\s) [NC]
+RewriteRule ^index\.php$ /manage/ [R=301,L]
+
+# Route non-file, non-directory admin requests through the front controller.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L,QSA]
